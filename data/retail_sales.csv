@@ -1,0 +1,16 @@
+sale_id,sale_date,product,category,quantity,unit_price,discount_pct,payment_method,region
+S001,2025-01-05,Wireless Mouse,Electronics,2,24.99,0.00,Card,West
+S002,2025-01-12,Desk Lamp,Home,1,39.50,0.10,Cash,East
+S003,2025-01-19,Notebook,Stationery,5,4.25,0.00,Card,North
+S004,2025-02-02,Wireless Mouse,Electronics,1,24.99,0.05,Digital Wallet,South
+S005,2025-02-09,Water Bottle,Accessories,3,18.00,0.00,Card,West
+S006,2025-02-16,Desk Lamp,Home,2,39.50,0.15,Card,North
+S007,2025-02-23,Notebook,Stationery,8,4.25,0.00,Cash,East
+S008,2025-03-03,Wireless Mouse,Electronics,2,24.99,0.10,Card,East
+S009,2025-03-10,Water Bottle,Accessories,1,18.00,0.00,Digital Wallet,South
+S010,2025-03-17,Desk Lamp,Home,1,39.50,0.00,Card,West
+S011,2025-03-24,Notebook,Stationery,4,4.25,0.05,Cash,North
+S012,2025-03-29,Wireless Mouse,Electronics,3,24.99,0.00,Card,South
+S013,2025-04-04,Water Bottle,Accessories,2,18.00,0.10,Card,North
+S014,2025-04-11,Desk Lamp,Home,1,39.50,0.05,Digital Wallet,East
+S015,2025-04-18,Notebook,Stationery,6,4.25,0.00,Cash,West
